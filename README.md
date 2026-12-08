@@ -4,16 +4,27 @@ Code from my undergraduate (S1/B4) thesis in physics at Universitas Gadjah Mada:
 surface plasmon resonance (SPR) in the Kretschmann configuration, prism / Au (40 nm) / Ag/rGO / air,
 at 632.8 nm and 405 nm. Only the code is published here; the measured data are not included (see `data/README.md`).
 
+> **About this code.** The research of my thesis was experimental (synthesis, characterisation and SPR measurements).
+> This code is a side project: I wrote it to learn computational physics and added it to the thesis as a supporting
+> calculation. It has known shortcomings (listed below) and has only been checked with the tests in `tests/`.
+> Use it as a learning tool and check the results yourself. Corrections and suggestions are welcome.
+
+**New to this?** Start with [TUTORIAL.md](TUTORIAL.md) and
+[`notebooks/00_quickstart_simulation.ipynb`](notebooks/00_quickstart_simulation.ipynb), which runs without any data
+([open in Google Colab](https://colab.research.google.com/github/fauzan-abd/b4-thesis/blob/main/notebooks/00_quickstart_simulation.ipynb)).
+
 ## Contents
 
 | Path | Content |
 |---|---|
 | `src/spr_tools.py` | Transfer matrix method (p-polarisation), resonance-angle search, BK7 Sellmeier, refractiveindex.info table reader, Beer–Lambert extinction coefficient, Kramers–Kronig (principal value by singularity subtraction) |
 | `tests/` | Checks against the Fresnel coefficient $r_p$, the surface-plasmon wave vector of thick Au, BK7 at 587.6 nm, and an analytic Lorentz oscillator for the Kramers–Kronig transform |
+| `notebooks/00_quickstart_simulation.ipynb` | Simulate SPR curves for your own sample: Au thickness, added layers, effective thickness from a measured shift, bulk sensitivity, 632.8 vs 405 nm (no data needed) |
 | `notebooks/01_kramers_kronig_AgrGO.ipynb` | $n, k$ from UV-Vis absorbance (Beer–Lambert + Kramers–Kronig), with sensitivity to thickness and extrapolation |
 | `notebooks/02_spr_tmm_dispersion.ipynb` | Reflectance vs angle, comparison with measured resonance shifts (equivalent layer thickness), SPP dispersion |
 | `original/` | The two notebooks as used in the thesis (comments in Indonesian; data removed) |
 | `data/` | Public Au optical constants; description of the expected local data files |
+| `TUTORIAL.md` | How to use the code, for students in an experimental SPR lab |
 
 ```bash
 pip install -r requirements.txt
