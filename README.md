@@ -4,10 +4,7 @@ Code from my undergraduate (S1/B4) thesis in physics at Universitas Gadjah Mada:
 surface plasmon resonance (SPR) in the Kretschmann configuration, prism / Au (40 nm) / Ag/rGO / air,
 at 632.8 nm and 405 nm. Only the code is published here; the measured data are not included (see `data/README.md`).
 
-> **About this code.** The research of my thesis was experimental (synthesis, characterisation and SPR measurements).
-> This code is a side project: I wrote it to learn computational physics and added it to the thesis as a supporting
-> calculation. It has known shortcomings (listed below) and has only been checked with the tests in `tests/`.
-> Use it as a learning tool and check the results yourself. Corrections and suggestions are welcome.
+**About this code.** The research of my thesis was experimental (synthesis, characterisation and SPR measurements). This code is a side project that I did as a hobby. I wrote it to learn computational physics and added it to the thesis as a supporting calculation. It has known shortcomings (listed below) and has only been checked with the tests in `tests/`. Use it as a learning tool and check the results yourself. Corrections and suggestions are welcome.
 
 **New to this?** Start with [TUTORIAL.md](TUTORIAL.md) and
 [`notebooks/00_quickstart_simulation.ipynb`](notebooks/00_quickstart_simulation.ipynb), which runs without any data
